@@ -17,3 +17,7 @@ Describe one specific person in a flowing paragraph, generate, then judge the re
 ## License
 
 AGPL-3.0 — see [LICENSE](LICENSE).
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=persona-image-generation).
